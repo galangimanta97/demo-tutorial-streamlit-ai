@@ -54,6 +54,12 @@ Ensure you have Python installed. It is recommended to use `miniconda` or `conda
 
     The application will be accessible in your web browser at `http://localhost:8501`.
 
+### Example output
+
+This is an example output for chat app using Streamlit
+<img width="1919" height="910" alt="image" src="https://github.com/user-attachments/assets/2a079a1f-81a7-4590-91d4-85bd32ad3468" />
+
+
 ## Code Structure
 
 - streamlit_app.py: The main Streamlit application file, containing the chatbot UI and logic.
@@ -61,3 +67,4 @@ Ensure you have Python installed. It is recommended to use `miniconda` or `conda
 - requirements.txt: Lists all Python dependencies required for the project.
 - streamlit_react_app.py: (Optional) Another Streamlit application, possibly demonstrating React integration.
 - streamlit_react_tools_app.py: (Optional) Another Streamlit application, possibly demonstrating React tools integration.
+
